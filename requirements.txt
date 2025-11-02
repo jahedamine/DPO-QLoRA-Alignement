@@ -1,0 +1,13 @@
+# Bibliothèques fondamentales
+torch
+accelerate
+datasets
+
+# Écosystème Hugging Face
+transformers
+peft
+trl
+
+# Quantification
+bitsandbytes
+scipy

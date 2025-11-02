@@ -1,0 +1,111 @@
+Timestamp,Level,Message
+"Nov 2, 2025, 8:23:08 PM",WARNING,0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+"Nov 2, 2025, 8:23:08 PM",WARNING,0.00s - to python to disable frozen modules.
+"Nov 2, 2025, 8:23:08 PM",WARNING,0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+"Nov 2, 2025, 8:23:08 PM",WARNING,"0.00s - Debugger warning: It seems that frozen modules are being used, which may"
+"Nov 2, 2025, 8:23:07 PM",WARNING,kernel 8aa8db93-8e1b-46a0-96ab-dabafc01ecab restarted
+"Nov 2, 2025, 8:23:07 PM",INFO,"AsyncIOLoopKernelRestarter: restarting kernel (1/5), keep random ports"
+"Nov 2, 2025, 8:20:45 PM",INFO,Kernel interrupted: 8aa8db93-8e1b-46a0-96ab-dabafc01ecab
+"Nov 2, 2025, 8:20:16 PM",WARNING,"To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags."
+"Nov 2, 2025, 8:20:16 PM",WARNING,2025-11-02 19:20:16.040540: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+"Nov 2, 2025, 8:20:15 PM",WARNING,W0000 00:00:1762111215.997907    2390 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:20:15 PM",WARNING,W0000 00:00:1762111215.997903    2390 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:20:15 PM",WARNING,W0000 00:00:1762111215.997899    2390 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:20:15 PM",WARNING,W0000 00:00:1762111215.997855    2390 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:20:15 PM",WARNING,E0000 00:00:1762111215.402849    2390 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+"Nov 2, 2025, 8:20:15 PM",WARNING,E0000 00:00:1762111215.300634    2390 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+"Nov 2, 2025, 8:20:15 PM",WARNING,WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+"Nov 2, 2025, 8:20:14 PM",WARNING,2025-11-02 19:20:14.967890: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+"Nov 2, 2025, 8:14:59 PM",WARNING,0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+"Nov 2, 2025, 8:14:59 PM",WARNING,0.00s - to python to disable frozen modules.
+"Nov 2, 2025, 8:14:59 PM",WARNING,0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+"Nov 2, 2025, 8:14:59 PM",WARNING,"0.00s - Debugger warning: It seems that frozen modules are being used, which may"
+"Nov 2, 2025, 8:14:58 PM",WARNING,kernel 8aa8db93-8e1b-46a0-96ab-dabafc01ecab restarted
+"Nov 2, 2025, 8:14:58 PM",INFO,"AsyncIOLoopKernelRestarter: restarting kernel (1/5), keep random ports"
+"Nov 2, 2025, 8:08:10 PM",WARNING,"To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags."
+"Nov 2, 2025, 8:08:10 PM",WARNING,2025-11-02 19:08:10.904676: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+"Nov 2, 2025, 8:08:10 PM",WARNING,W0000 00:00:1762110490.895889     229 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:08:10 PM",WARNING,W0000 00:00:1762110490.895885     229 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:08:10 PM",WARNING,W0000 00:00:1762110490.895870     229 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:08:10 PM",WARNING,W0000 00:00:1762110490.895498     229 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+"Nov 2, 2025, 8:08:10 PM",WARNING,E0000 00:00:1762110490.867860     229 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+"Nov 2, 2025, 8:08:10 PM",WARNING,E0000 00:00:1762110490.853855     229 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+"Nov 2, 2025, 8:08:10 PM",WARNING,WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+"Nov 2, 2025, 8:08:10 PM",WARNING,2025-11-02 19:08:10.808945: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+"Nov 2, 2025, 8:06:50 PM",WARNING,    Setting websocket_ping_timeout=30000
+"Nov 2, 2025, 8:06:50 PM",WARNING,The websocket_ping_timeout (90000) cannot be longer than the websocket_ping_interval (30000).
+"Nov 2, 2025, 8:06:50 PM",INFO,Connecting to kernel 8aa8db93-8e1b-46a0-96ab-dabafc01ecab.
+"Nov 2, 2025, 8:06:50 PM",WARNING,0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+"Nov 2, 2025, 8:06:50 PM",WARNING,0.00s - to python to disable frozen modules.
+"Nov 2, 2025, 8:06:50 PM",WARNING,0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+"Nov 2, 2025, 8:06:50 PM",WARNING,"0.00s - Debugger warning: It seems that frozen modules are being used, which may"
+"Nov 2, 2025, 8:06:49 PM",INFO,Kernel started: 8aa8db93-8e1b-46a0-96ab-dabafc01ecab
+"Nov 2, 2025, 8:06:49 PM",WARNING,  validate_schema(_schema)
+"Nov 2, 2025, 8:06:49 PM",WARNING,"/usr/local/lib/python3.12/dist-packages/jupyter_events/schema.py:68: JupyterEventsVersionWarning: The `version` property of an event schema must be a string. It has been type coerced, but in a future version of this library, it will fail to validate. Please update schema: https://events.jupyter.org/jupyter_server/kernel_actions/v1"
+"Nov 2, 2025, 8:06:48 PM",WARNING,0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+"Nov 2, 2025, 8:06:48 PM",WARNING,0.00s - to python to disable frozen modules.
+"Nov 2, 2025, 8:06:48 PM",WARNING,0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+"Nov 2, 2025, 8:06:48 PM",WARNING,"0.00s - Debugger warning: It seems that frozen modules are being used, which may"
+"Nov 2, 2025, 8:06:31 PM",INFO,Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+"Nov 2, 2025, 8:06:31 PM",INFO,    http://127.0.0.1:9000/
+"Nov 2, 2025, 8:06:31 PM",INFO,http://172.28.0.12:9000/
+"Nov 2, 2025, 8:06:31 PM",INFO,Jupyter Server 2.14.0 is running at:
+"Nov 2, 2025, 8:06:31 PM",INFO,Serving notebooks from local directory: /
+"Nov 2, 2025, 8:06:31 PM",INFO,panel.io.jupyter_server_extension 
+"Nov 2, 2025, 8:06:31 PM",INFO,nbclassic 
+"Nov 2, 2025, 8:06:31 PM",INFO,jupyterlab_jupytext 
+"Nov 2, 2025, 8:06:31 PM",INFO,[Jupytext Server Extension] Deriving an AsyncTextFileContentsManager from AsyncLargeFileManager
+"Nov 2, 2025, 8:06:31 PM",INFO,jupyter_server_terminals 
+"Nov 2, 2025, 8:06:31 PM",INFO,ipyparallel 
+"Nov 2, 2025, 8:06:31 PM",INFO,Loading IPython parallel extension
+"Nov 2, 2025, 8:06:31 PM",INFO,google.colab._serverextension 
+"Nov 2, 2025, 8:06:31 PM",INFO,google.colab server extension initialized on gpu-t4-s-2xq7vi96kaptw.
+"Nov 2, 2025, 8:06:31 PM",INFO,google.colab 
+"Nov 2, 2025, 8:06:31 PM",INFO,notebook_shim 
+"Nov 2, 2025, 8:06:31 PM",WARNING,Customizing authentication via ServerApp.login_handler_class=<class 'google.colab._login_handler.ColabLoginHandler'> is deprecated in Jupyter Server 2.0. Use ServerApp.identity_provider_class. Falling back on legacy authentication.
+"Nov 2, 2025, 8:06:31 PM",INFO,panel.io.jupyter_server_extension 
+"Nov 2, 2025, 8:06:31 PM",INFO,notebook_shim 
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/root/.jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/root/.local/etc/jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/usr/etc/jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_notebook_config.d/panel-client-jupyter.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_notebook_config.d/jupytext.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_notebook_config.d/ipyparallel.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/etc/jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",WARNING,    	/root/.jupyter/jupyter_notebook_config.json
+"Nov 2, 2025, 8:06:31 PM",INFO,Writing Jupyter server cookie secret to /root/.local/share/jupyter/runtime/jupyter_cookie_secret
+"Nov 2, 2025, 8:06:31 PM",INFO,nbclassic 
+"Nov 2, 2025, 8:06:31 PM",INFO,jupyterlab_jupytext 
+"Nov 2, 2025, 8:06:31 PM",INFO,jupyter_server_terminals 
+"Nov 2, 2025, 8:06:31 PM",INFO,ipyparallel 
+"Nov 2, 2025, 8:06:31 PM",INFO,google.colab._serverextension 
+"Nov 2, 2025, 8:06:31 PM",INFO,google.colab 
+"Nov 2, 2025, 8:06:31 PM",INFO,Extension package panel.io.jupyter_server_extension took 1.5088s to import
+"Nov 2, 2025, 8:06:29 PM",WARNING,"A `_jupyter_server_extension_points` function was not found in nbclassic. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server."
+"Nov 2, 2025, 8:06:29 PM",INFO,Extension package jupyterlab_jupytext took 0.4046s to import
+"Nov 2, 2025, 8:06:29 PM",WARNING,"A `_jupyter_server_extension_points` function was not found in ipyparallel. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server."
+"Nov 2, 2025, 8:06:29 PM",INFO,Extension package ipyparallel took 0.1479s to import
+"Nov 2, 2025, 8:06:29 PM",WARNING,  validate_schema(_schema)
+"Nov 2, 2025, 8:06:29 PM",WARNING,"/usr/local/lib/python3.12/dist-packages/jupyter_events/schema.py:68: JupyterEventsVersionWarning: The `version` property of an event schema must be a string. It has been type coerced, but in a future version of this library, it will fail to validate. Please update schema: https://events.jupyter.org/jupyter_server/kernel_actions/v1"
+"Nov 2, 2025, 8:06:29 PM",WARNING,  validate_schema(_schema)
+"Nov 2, 2025, 8:06:29 PM",WARNING,"/usr/local/lib/python3.12/dist-packages/jupyter_events/schema.py:68: JupyterEventsVersionWarning: The `version` property of an event schema must be a string. It has been type coerced, but in a future version of this library, it will fail to validate. Please update schema: https://events.jupyter.org/jupyter_server/gateway_client/v1"
+"Nov 2, 2025, 8:06:29 PM",WARNING,  validate_schema(_schema)
+"Nov 2, 2025, 8:06:29 PM",WARNING,"/usr/local/lib/python3.12/dist-packages/jupyter_events/schema.py:68: JupyterEventsVersionWarning: The `version` property of an event schema must be a string. It has been type coerced, but in a future version of this library, it will fail to validate. Please update schema: https://events.jupyter.org/jupyter_server/contents_service/v1"
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/root/.jupyter/jupyter_server_config.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/root/.local/etc/jupyter/jupyter_server_config.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/etc/jupyter/jupyter_server_config.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/etc/jupyter/jupyter_server_config.d/nbclassic.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/etc/jupyter/jupyter_server_config.d/google.colab.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/panel-client-jupyter.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/notebook_shim.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/nbclassic.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/jupytext.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/jupyter_server_terminals.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/ipyparallel.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/usr/local/etc/jupyter/jupyter_server_config.d/google.colab._serverextension.json
+"Nov 2, 2025, 8:06:29 PM",WARNING,    	/etc/jupyter/jupyter_server_config.json
+"Nov 2, 2025, 8:06:28 PM",WARNING,ServerApp.iopub_data_rate_limit config is deprecated in 2.0. Use ZMQChannelsWebsocketConnection.iopub_data_rate_limit.
+"Nov 2, 2025, 8:06:28 PM",WARNING,[W 2025-11-02 19:06:28.653 ServerApp] ServerApp.token config is deprecated in 2.0. Use IdentityProvider.token.
+"Nov 2, 2025, 8:06:28 PM",WARNING,  warn(
